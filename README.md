@@ -30,6 +30,7 @@ This repository publishes the **result files from our physical `Tesla P40 (24 Gi
 | **Zero-VRAM Fact Plaster (`.aeng`)** | Vector DB / RAG GPU overhead | **`30 µs` lookup, `1.0` recall, `0` placebo hits** | `AENG` magic + SHA-256 ([`plaster-ghost-v020.manifest.json`](receipts/plaster-ghost-v020.manifest.json)) |
 | **Autonomic Dream / Adrenaline Chain** | Unbounded sampling / silent drift | **`temp=0.0` on anomalies, `temp=0.8` in REM** | Hash-chained JSONL ([`ghost-dreams.jsonl`](receipts/ghost-dreams.jsonl)) |
 | **Hermetic Skill Forge (`bwrap --unshare-net`)** | Unsandboxed `eval` / `exec` | **`compile=0`, `test=0`, `0` network/unsafe tokens** | Deterministic math skill ([`r051-deterministic-math.manifest.json`](receipts/r051-deterministic-math.manifest.json)) |
+| **SPITFIRE v0.3.0 (`Auto-Spitfire` + `RUST_ANVIL`)** | Multi-thousand-token GPU boilerplate loops | **`< 1 ms` RAM pre-aim (`0 MiB` VRAM), `610 ms` Xeon `bwrap`, `22/22` Aider Polyglot Rust PASS** | [Benchmark & Procedures](benchmarks/2026-12-13-spitfire-v030-cpu-ram-polyglot-rust.md) |
 
 ## Upstream Pure-Rust Contributions
 

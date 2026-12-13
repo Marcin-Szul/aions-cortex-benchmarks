@@ -5,6 +5,8 @@
 **Open Verifier, Closed Engine.**  
 Pure-Rust cryptographic verifier and adversarial anti-hallucination trap suite for **AIONS FGI-CORTEX** (`Ghost in the Shell v0.2` + `AIONS-Engram v2.0`).
 
+**[Watch 3-Min Live Lab Session (HTTP Wiretap & 25 Replays on Tesla P40/M60)](https://youtu.be/OVHGnFwuwBE)** · **[Pure-Rust Suite (`aions-terminator-office`)](https://github.com/Marcin-Szul/aions-terminator-office)** · **[Landing & Beta](https://aions.lore-arc.org)**
+
 > **5-Second Verification (Zero GPU, Zero Python, Zero Network):**
 > ```bash
 > git clone https://github.com/Marcin-Szul/aions-cortex-benchmarks.git

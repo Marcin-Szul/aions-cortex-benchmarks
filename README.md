@@ -44,3 +44,9 @@ We build in the open where it strengthens the Rust AI & systems ecosystem:
 
 - **This repository (`aions-cortex-benchmarks`):** MIT License — free to clone, run, audit, and integrate into your own CI.
 - **Production Engines (`AIONS FGI-CORTEX`, `CBMS`, `Neural Socket`):** Proprietary commercial software. For enterprise pilots, air-gapped deployments, or licensing inquiries: **[https://aions.lore-arc.org](https://aions.lore-arc.org)**.
+
+## 2026-12-14 — MiMi Non-Thinking + Spitfire: 90/90 Aider Polyglot Rust
+
+- **Score:** `90/90` unit tests (`100%`, `3/3` locked contracts: `pig_latin` 22/22, `bowling` 31/31, `poker` 37/37)
+- **Hardware:** Single 24 GB NVIDIA Tesla P40 (`Qwen3.6-35B-A3B`, `enable_thinking: false`, MTP-2)
+- **Report:** [benchmarks/2026-12-14-mimi-non-thinking-spitfire-polyglot-rust-90-of-90.md](benchmarks/2026-12-14-mimi-non-thinking-spitfire-polyglot-rust-90-of-90.md)

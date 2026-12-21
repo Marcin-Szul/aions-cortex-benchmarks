@@ -4,6 +4,8 @@
 
 21 December 2026 · Design history and proposed measurements
 
+For the observed deployment, see the [hardware and CBMS memory map](MEMORY-SYSTEMS.md). The hardware cache and the application archive share a label but operate at different layers.
+
 ## What travels from memory to a decision?
 
 Consider a recurring classification task. A compact table can map a familiar cue to a candidate action. An unfamiliar cue requires a lookup in the larger fact store. In both cases the candidate still needs to pass the applicable checks before execution. This example explains the intended division of labour. It is not a recorded benchmark.

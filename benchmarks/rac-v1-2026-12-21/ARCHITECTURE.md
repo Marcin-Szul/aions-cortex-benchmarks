@@ -83,3 +83,9 @@ Integration was NO-GO in the 11:40 UTC canonical freeze. Principal issues: incom
 ## 7. Design history
 
 [CPU and memory](CPU-AND-MEMORY.md) · [Rat cortex research](RAT-CORTEX.md)
+
+## 8. Runtime environment and persistent state
+
+[Live memory map and CBMS read path](MEMORY-SYSTEMS.md) · [Recall measurements](verification/memory-observations.json)
+
+The observed memory services are shared infrastructure. No aggregate service metric is scored as a RAC cognitive result.

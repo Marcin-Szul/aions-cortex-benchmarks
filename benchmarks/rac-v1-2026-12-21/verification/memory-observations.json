@@ -1,0 +1,67 @@
+{
+  "date_utc": "2026-12-21",
+  "scope": "Internal observation of AIONS services, separate from RAC component test results",
+  "archive": {
+    "rows": 98575,
+    "superseded": 35962,
+    "current": 62613,
+    "session_count": 325,
+    "estimated_tokens_all_revisions": 44162822,
+    "segment_sizes_bytes": [
+      67104511,
+      37286186
+    ],
+    "segment_sum_bytes": 104390697,
+    "kr_present": 98575,
+    "hangul_present": 98575
+  },
+  "structured_store": {
+    "memory_rows": 439,
+    "relations": 41
+  },
+  "configuration": {
+    "hot_cache_estimated_tokens": 1000000,
+    "model_context_positions": 196608,
+    "unified_kv": true,
+    "slots": 3,
+    "watcher_compaction_enabled": false,
+    "watcher_threshold_tokens": 120000
+  },
+  "probe": {
+    "query": "RAC-V1-CPU-RAT-RESEARCH",
+    "current_only": true,
+    "k": 6,
+    "excerpt_chars": 300,
+    "ordered_ids_and_excerpts_match": true,
+    "calls": [
+      {
+        "payload_tiers": [
+          "L2",
+          "L2",
+          "L3",
+          "L3",
+          "L3",
+          "L3"
+        ],
+        "all_reported_exact": true,
+        "index_ms": 506.4,
+        "decode_ms": 6.9,
+        "total_ms": 516
+      },
+      {
+        "payload_tiers": [
+          "L2",
+          "L2",
+          "L2",
+          "L2",
+          "L2",
+          "L2"
+        ],
+        "all_reported_exact": true,
+        "index_ms": 477.2,
+        "decode_ms": 2.5,
+        "total_ms": 482.6
+      }
+    ]
+  }
+}

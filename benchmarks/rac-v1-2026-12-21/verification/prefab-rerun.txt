@@ -1,0 +1,263 @@
+RAC v1 — Independent observed prefab test reruns (2026-12-21 UTC)
+Scope: five unchanged standalone Rust source artifacts, compiled using a mktemp -d directory with mode 0700 and run as test executables there, one thread. No original source modifications and no production service changes. Input paths and local host names were omitted; command lines in logs are normalized to source basenames. SHA-256 is direct hash of the original file, not any redacted copy. Rustc command in each case: rustc --edition 2021 --test -D warnings "$SOURCE" -o "$TEST" ; "./$TEST" --test-threads=1
+Source paths are privately mapped by the canonical manifest. Tool transport metadata (device ID, PID and SSH tty notice) removed; compiler/runtime outputs otherwise retained. A4 not rerun; SSH host-key verification failed and its Desktop Commander device was offline. 182/182 fresh pass; 30 additional historical reported passes only; 212/212 historically recorded. AGI/general capability validation not performed.
+
+--- Execution context workstation ---
+RUN_ENVIRONMENT: Linux x86_64
+UTC: 2026-12-21T15:10:09Z
+rustc 1.99.0 (b940084d7 2026-09-28)
+binary: rustc
+commit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4
+commit-date: 2026-09-28
+host: x86_64-unknown-linux-gnu
+release: 1.99.0
+LLVM version: 23.1.1
+
+=== ARTIFACT: rac_v1_contamination_gate.rs ===
+77874fcbbc0a16611d5ea2fd9ace5fc8056b84e766460c2816499a25ae113bc5
+COMMAND: rustc --edition 2021 --test -D warnings rac_v1_contamination_gate.rs -o rac_v1_contamination_gate; ./rac_v1_contamination_gate --test-threads=1
+COMPILER_EXIT: 0
+
+running 33 tests
+test tests::a1_accepts_https_source ... ok
+test tests::a1_is_idempotent ... ok
+test tests::a1_normalizes_fullwidth_spaces_and_zero_width ... ok
+test tests::a1_rejects_agi_label ... ok
+test tests::a1_rejects_ai_label ... ok
+test tests::a1_rejects_biological_metaphor ... ok
+test tests::a1_rejects_contradictory_premises ... ok
+test tests::a1_rejects_control_char_label ... ok
+test tests::a1_rejects_duplicate_constraints ... ok
+test tests::a1_rejects_duplicate_premises ... ok
+test tests::a1_rejects_empty_constraints ... ok
+test tests::a1_rejects_empty_label ... ok
+test tests::a1_rejects_empty_premise_entry ... ok
+test tests::a1_rejects_imprecise_label ... ok
+test tests::a1_rejects_key_value_contradiction ... ok
+test tests::a1_rejects_polish_marker_contradiction ... ok
+test tests::a1_rejects_popculture_label ... ok
+test tests::a1_rejects_short_label ... ok
+test tests::a1_rejects_unverified_assumption ... ok
+test tests::a1_rejects_whitespace_only_constraints ... ok
+test tests::a1_splits_conjunctions_and_normalizes_unicode_trim ... ok
+test tests::a7_clean_candidate_allowed_with_score_100 ... ok
+test tests::a7_kills_cross_language_with_score_100 ... ok
+test tests::a7_kills_cyrillic_homoglyph_collision ... ok
+test tests::a7_kills_existing_codeone_collision ... ok
+test tests::a7_kills_existing_nwrd_v2_collision ... ok
+test tests::a7_kills_homoglyph_codeone_collision ... ok
+test tests::a7_kills_lexical_ambiguity_with_single_hit ... ok
+test tests::a7_kills_polish_english_collision ... ok
+test tests::a7_kills_trademark_collision ... ok
+test tests::a7_multiple_findings_are_deterministic ... ok
+test tests::a7_noncritical_rule_does_not_kill ... ok
+test tests::a7_reason_display_matches_code ... ok
+
+test result: ok. 33 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+TEST_EXIT: 0
+
+=== ARTIFACT: rac_v1_cycle_arbiter.rs ===
+3aaccc1a251077fb454dbb83199a0dd5c8825698005108cb73069114ac77b538
+COMMAND: rustc --edition 2021 --test -D warnings rac_v1_cycle_arbiter.rs -o rac_v1_cycle_arbiter; ./rac_v1_cycle_arbiter --test-threads=1
+COMPILER_EXIT: 0
+
+running 39 tests
+test tests::complete_flow_runs_a2_then_a3_then_a6 ... ok
+test tests::compressor_deduplicates_equal_fields_and_sorts_canonically ... ok
+test tests::compressor_keeps_verified_constraint_even_without_proposal_field ... ok
+test tests::compressor_rejects_conflicting_duplicate_values ... ok
+test tests::compressor_rejects_invalid_bounds ... ok
+test tests::compressor_rejects_proposal_that_overrides_required_value ... ok
+test tests::compressor_rejects_values_outside_hard_bounds ... ok
+test tests::compressor_removes_noise_and_underspecified_fields ... ok
+test tests::io_gate_buffer_limit_returns_unbuffered_event_to_caller ... ok
+test tests::io_gate_buffers_ordinary_events_while_muted ... ok
+test tests::io_gate_continues_to_deliver_critical_events_during_interrupt ... ok
+test tests::io_gate_critical_alarm_is_never_lost_when_queue_is_full ... ok
+test tests::io_gate_delivers_normally_when_open ... ok
+test tests::io_gate_enters_synthesis_muted ... ok
+test tests::io_gate_overheat_interrupts_synthesis_immediately ... ok
+test tests::io_gate_positive_swap_is_critical ... ok
+test tests::io_gate_rejects_nested_synthesis_and_finish_when_open ... ok
+test tests::io_gate_releases_buffer_after_critical_interrupt ... ok
+test tests::io_gate_releases_buffer_in_fifo_order ... ok
+test tests::io_gate_zero_swap_is_buffered_as_ordinary ... ok
+test tests::locked_cycle_preserves_direction_bounds_and_canonical_fields ... ok
+test tests::micro_correction_cannot_break_verified_constraint ... ok
+test tests::micro_correction_is_atomic_when_a_later_change_is_invalid ... ok
+test tests::micro_correction_rejects_out_of_bounds_value ... ok
+test tests::micro_correction_rejects_unknown_field ... ok
+test tests::micro_correction_updates_unconstrained_field_within_bounds ... ok
+test tests::pipeline_locks_cycle_after_all_three_phases ... ok
+test tests::pipeline_rejects_compress_before_direction ... ok
+test tests::pipeline_rejects_correct_before_compression ... ok
+test tests::pipeline_rejects_lock_before_micro_correction ... ok
+test tests::pipeline_rejects_second_direction_proposal ... ok
+test tests::synthesizer_builds_only_verified_required_fields ... ok
+test tests::synthesizer_rejects_duplicate_constraint_ids ... ok
+test tests::synthesizer_rejects_duplicate_evidence ... ok
+test tests::synthesizer_rejects_duplicate_field_requirements ... ok
+test tests::synthesizer_rejects_empty_requirement_list ... ok
+test tests::synthesizer_rejects_missing_constraint ... ok
+test tests::synthesizer_rejects_unrequested_evidence ... ok
+test tests::synthesizer_rejects_unsatisfied_constraint ... ok
+
+test result: ok. 39 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+TEST_EXIT: 0
+
+=== ARTIFACT: rac_v1_regression_gate.rs ===
+26156e2c67abe474aa3bc2cc4bd0c127ab5f7b0b33e2f11a3fa1932063ac04e0
+COMMAND: rustc --edition 2021 --test -D warnings rac_v1_regression_gate.rs -o rac_v1_regression_gate; ./rac_v1_regression_gate --test-threads=1
+COMPILER_EXIT: 0
+
+running 30 tests
+test tests::audit_counts_changed_positions_exactly ... ok
+test tests::audit_detects_noop_candidate ... ok
+test tests::audit_is_deterministic_for_same_input ... ok
+test tests::audit_rejects_corrupted_checksum ... ok
+test tests::audit_rejects_length_mismatch ... ok
+test tests::audit_reports_max_abs_delta_and_sum_delta ... ok
+test tests::blacklisted_candidate_cannot_be_retried ... ok
+test tests::end_to_end_gate_then_promotion ... ok
+test tests::end_to_end_regression_blocks_promotion ... ok
+test tests::gate_improvement_on_locked_tasks_passes ... ok
+test tests::gate_incomplete_evaluation_is_rejected ... ok
+test tests::gate_margin_below_threshold_is_rejected ... ok
+test tests::gate_margin_exactly_at_threshold_passes ... ok
+test tests::gate_missing_cross_task_transfer_is_rejected ... ok
+test tests::gate_negative_cross_task_transfer_is_rejected ... ok
+test tests::gate_regression_on_one_of_fifty_tasks_is_rejected ... ok
+test tests::gate_reports_margin_and_transfer ... ok
+test tests::gate_tie_with_placebo_is_rejected ... ok
+test tests::independent_candidates_do_not_interfere ... ok
+test tests::no_half_promoted_state_after_any_rejection ... ok
+test tests::promote_backup_id_is_deterministic ... ok
+test tests::promote_corrupted_checksum_is_rejected ... ok
+test tests::promote_disk_below_threshold_rolls_back_and_blacklists ... ok
+test tests::promote_gate_regression_is_rejected ... ok
+test tests::promote_happy_path_returns_backup_id ... ok
+test tests::promote_incomplete_evaluation_is_rejected ... ok
+test tests::promote_noop_candidate_is_rejected ... ok
+test tests::promote_placebo_tie_is_rejected ... ok
+test tests::promote_single_byte_of_swap_rolls_back ... ok
+test tests::second_attempt_on_completed_candidate_is_blocked ... ok
+
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TEST_EXIT: 0
+
+--- Execution context vm ---
+RUN_ENVIRONMENT: Linux x86_64
+UTC: 2026-12-21T15:09:55Z
+rustc 1.100.0 (0ef1bc386 2026-11-09) (Fedora 1.100.0-1.fc45)
+binary: rustc
+commit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a
+commit-date: 2026-11-09
+host: x86_64-unknown-linux-gnu
+release: 1.100.0
+LLVM version: 23.1.5
+
+=== ARTIFACT: rac_v1_efficiency_drive.rs ===
+fc33b6ad5cf7911a1144ef258fe1c46645b89bbea0ccf1f3742deb842e704ab7
+COMMAND: rustc --edition 2021 --test -D warnings rac_v1_efficiency_drive.rs -o rac_v1_efficiency_drive; ./rac_v1_efficiency_drive --test-threads=1
+COMPILER_EXIT: 0
+
+running 44 tests
+test tests::accepts_exact_budget_and_risk_boundary ... ok
+test tests::attempt_cannot_be_completed_twice ... ok
+test tests::bypassing_priority_is_rejected ... ok
+test tests::chooses_best_return_after_cost_and_risk_filters ... ok
+test tests::cool_idle_hardware_explores ... ok
+test tests::cpu_at_limit_throttles ... ok
+test tests::deadline_overflow_fails_before_recording ... ok
+test tests::deadline_overrun_is_regression_even_with_gain ... ok
+test tests::exact_age_limit_is_fresh ... ok
+test tests::exact_memory_thresholds_are_eligible ... ok
+test tests::exit_code_mismatch_is_regression_even_with_gain ... ok
+test tests::failed_prediction_write_never_issues_permit ... ok
+test tests::far_future_sample_fails_secure ... ok
+test tests::forecast_must_predict_positive_time_savings ... ok
+test tests::full_prediction_outcome_delta_loop_creates_a_recursive_gap ... ok
+test tests::future_sample_fails_secure ... ok
+test tests::hot_gpu_throttles ... ok
+test tests::infinite_temperature_fails_secure ... ok
+test tests::invalid_limit_order_is_rejected ... ok
+test tests::invalid_psi_fails_secure ... ok
+test tests::invalid_psi_limit_is_rejected ... ok
+test tests::low_ram_holds ... ok
+test tests::low_vram_holds ... ok
+test tests::memory_regression_overrides_time_gain ... ok
+test tests::nan_temperature_fails_secure ... ok
+test tests::one_byte_of_swap_blocks_exploration ... ok
+test tests::operator_activity_holds ... ok
+test tests::outcome_without_prediction_is_rejected ... ok
+test tests::persists_structured_prediction_before_returning_permit ... ok
+test tests::psi_at_limit_throttles ... ok
+test tests::quality_regression_overrides_time_gain ... ok
+test tests::ratios_at_integer_limits_do_not_overflow_or_round ... ok
+test tests::regression_signals_rollback_and_blocks_repeat_after_acknowledgement ... ok
+test tests::rejects_future_and_pre_action_outcomes ... ok
+test tests::rejects_zero_cost_gain_and_duplicate_ids ... ok
+test tests::stale_sample_fails_secure ... ok
+test tests::start_rechecks_staleness_after_planning ... ok
+test tests::swap_takes_priority_over_operator ... ok
+test tests::ties_prefer_lower_risk_then_cost_then_id ... ok
+test tests::warm_cpu_holds ... ok
+test tests::warm_gpu_holds ... ok
+test tests::weak_gain_is_neutral_and_does_not_requeue ... ok
+test tests::wrong_attempt_cannot_consume_prediction ... ok
+test tests::zero_budget_selects_nothing ... ok
+
+test result: ok. 44 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+TEST_EXIT: 0
+
+=== ARTIFACT: rac_v1_evolution_engine.rs ===
+f7808d6a94cb478506dd559d430755955761c20575201df57e0ac02db2b92b9d
+COMMAND: rustc --edition 2021 --test -D warnings rac_v1_evolution_engine.rs -o rac_v1_evolution_engine; ./rac_v1_evolution_engine --test-threads=1
+COMPILER_EXIT: 0
+
+running 36 tests
+test tests::a12_exponential_growth_and_escalation_ladder ... ok
+test tests::a12_fractional_growth_factor_is_deterministic ... ok
+test tests::a12_idle_cycles_raise_pressure_exponentially ... ok
+test tests::a12_pressure_relief_saturates_at_zero ... ok
+test tests::a12_progress_resets_streak_but_never_refunds_time ... ok
+test tests::a12_rejects_invalid_growth_ratio ... ok
+test tests::a12_rejects_invalid_zero_base_cost ... ok
+test tests::a12_rejects_unordered_thresholds ... ok
+test tests::a12_saturates_without_overflow_for_huge_streak ... ok
+test tests::a13_ignores_unverified_and_failing_self ... ok
+test tests::a13_prefers_cross_domain_over_same_domain_tie ... ok
+test tests::a13_prefers_direct_port_over_adapter ... ok
+test tests::a13_rejects_adapter_bottleneck_capacity ... ok
+test tests::a13_rejects_capacity_too_low ... ok
+test tests::a13_rejects_incompatible_interface ... ok
+test tests::a13_rejects_no_compatible_source ... ok
+test tests::a13_transfers_across_foreign_domain_by_function_physics ... ok
+test tests::a13_uses_adapter_when_no_direct_interface_matches ... ok
+test tests::a14_detects_self_cycle ... ok
+test tests::a14_detects_three_node_cycle ... ok
+test tests::a14_deterministic_tie_break_and_budget_cutoff ... ok
+test tests::a14_plans_multi_stage_graph_with_milestones ... ok
+test tests::a14_rejects_unknown_dependency ... ok
+test tests::a14_rejects_unknown_milestone_step ... ok
+test tests::a14_rejects_zero_time_cost ... ok
+test tests::a15_archive_preserves_multi_generation_chain ... ok
+test tests::a15_blocks_redeploy_of_dead_end_module ... ok
+test tests::a15_classifies_asset_and_liability ... ok
+test tests::a15_distinguishes_foundation_from_single_element_defect ... ok
+test tests::a15_refuses_incompatible_signature ... ok
+test tests::a15_refuses_invalid_tick_order ... ok
+test tests::a15_refuses_swap_if_active_still_asset_without_force ... ok
+test tests::a15_refuses_unverified_candidate ... ok
+test tests::a15_refuses_worse_candidate ... ok
+test tests::a15_swaps_liability_to_asset_and_archives_lineage ... ok
+test tests::e2e_a12_to_a13_to_a14_to_a15_pipeline ... ok
+
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+TEST_EXIT: 0
+

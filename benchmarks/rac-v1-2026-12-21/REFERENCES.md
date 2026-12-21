@@ -55,3 +55,7 @@ Relevance: distinguish artifacts that are available, artifacts that can be evalu
 ## Scope of literature review
 
 This is a targeted bibliography supporting the six-competency evaluation and evidence hygiene, not a systematic literature review or claim of priority over all prior art. The RAC mechanisms and test results are traceable from the separate [evidence registry](EVIDENCE.md).
+
+## R9 — Rodent models and anatomical sources
+
+[Four sources consulted during design, their scope and the archived wiring parameters](RAT-CORTEX.md)

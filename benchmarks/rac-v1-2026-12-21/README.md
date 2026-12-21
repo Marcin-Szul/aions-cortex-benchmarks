@@ -4,6 +4,12 @@
 
 > **Research status:** implemented and tested cognitive-architecture prototypes; empirical AGI classification remains an open claim. This publication separates proven contracts, observed test outcomes, and the broader hypothesis. It is not a declaration that an integrated RAC v1 has already passed a six-competency blind evaluation.
 
+## Research notes
+
+[CPU and memory](CPU-AND-MEMORY.md) · [Rat cortex research](RAT-CORTEX.md)
+
+The expanded edition adds design provenance and proposed measurements. It preserves the original test results.
+
 ## Evidence at a glance
 
 | Evidence | Outcome | Scope |

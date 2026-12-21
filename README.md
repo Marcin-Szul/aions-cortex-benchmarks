@@ -59,3 +59,7 @@ We build in the open where it strengthens the Rust AI & systems ecosystem:
 - **[Read the evidence dossier](benchmarks/rac-v1-2026-12-21/README.md) · [Download the complete ZIP](benchmarks/rac-v1-2026-12-21/RAC-v1-evidence-2026-12-21.zip)** · [Verification](benchmarks/rac-v1-2026-12-21/VERIFICATION.md)
 
 ZIP SHA-256: `876c7968dfbc09a6770a998a2c39ebe104c0b62a32c00340516e4a6b85cb5214`.
+
+### RAC v1 research notes
+
+[CPU, memory and Cyc lineage](benchmarks/rac-v1-2026-12-21/CPU-AND-MEMORY.md) explains which data the earlier prototype kept in RAM, what could fit in a processor cache and how to measure energy per correct answer. These research notes supplement the frozen evidence ZIP.

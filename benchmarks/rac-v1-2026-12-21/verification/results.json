@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "project": "RAC v1",
+  "snapshot_date_utc": "2026-12-21",
+  "canonical_freeze_utc": "2026-12-21T11:40:00Z",
+  "canonical_manifest_sha256": "14913702c042db79c1b12ffda1834c70630682f0767bf4e3b9dfc62114b4e634",
+  "rerun_stdout_sha256": "380339c606a9f9ab22a5531e5ceae4f4a0ef5fca344842937b9eb8d27e97ca0a",
+  "canonical_documented": {
+    "passed": 212,
+    "total": 212
+  },
+  "fresh_rerun": {
+    "passed": 182,
+    "executed": 182,
+    "failed": 0,
+    "not_executed": 30,
+    "compile_successes": 5,
+    "test_exit_successes": 5,
+    "status_of_A4": "BLOCKED_ACCESS; NOT_RUN; original documented PASS unaffected"
+  },
+  "artifacts": [
+    {
+      "source_basename": "rac_v1_contamination_gate.rs",
+      "scope": "A1+A7",
+      "canonical_sha256": "77874fcbbc0a16611d5ea2fd9ace5fc8056b84e766460c2816499a25ae113bc5",
+      "fresh_sha256_match": true,
+      "canonical_documented_tests": 33,
+      "canonical_documented_passed": 33,
+      "rerun_status": "rerun_pass",
+      "rerun_executed": 33,
+      "rerun_passed": 33,
+      "rerun_failed": 0,
+      "compile_exit": 0,
+      "test_exit": 0
+    },
+    {
+      "source_basename": "rac_v1_cycle_arbiter.rs",
+      "scope": "A2+A3+A6",
+      "canonical_sha256": "3aaccc1a251077fb454dbb83199a0dd5c8825698005108cb73069114ac77b538",
+      "fresh_sha256_match": true,
+      "canonical_documented_tests": 39,
+      "canonical_documented_passed": 39,
+      "rerun_status": "rerun_pass",
+      "rerun_executed": 39,
+      "rerun_passed": 39,
+      "rerun_failed": 0,
+      "compile_exit": 0,
+      "test_exit": 0
+    },
+    {
+      "source_basename": "rac_v1_overflow_guard.rs",
+      "scope": "A4",
+      "canonical_sha256": "bd07156ced1c626b27104f5b23b58e0c96bdbd32eb9530fe3c6c88804f05f652",
+      "fresh_sha256_match": null,
+      "canonical_documented_tests": 30,
+      "canonical_documented_passed": 30,
+      "rerun_status": "blocked_access_not_run",
+      "rerun_executed": 0,
+      "rerun_passed": null,
+      "rerun_failed": null,
+      "compile_exit": null,
+      "test_exit": null
+    },
+    {
+      "source_basename": "rac_v1_efficiency_drive.rs",
+      "scope": "A5",
+      "canonical_sha256": "fc33b6ad5cf7911a1144ef258fe1c46645b89bbea0ccf1f3742deb842e704ab7",
+      "fresh_sha256_match": true,
+      "canonical_documented_tests": 44,
+      "canonical_documented_passed": 44,
+      "rerun_status": "rerun_pass",
+      "rerun_executed": 44,
+      "rerun_passed": 44,
+      "rerun_failed": 0,
+      "compile_exit": 0,
+      "test_exit": 0
+    },
+    {
+      "source_basename": "rac_v1_regression_gate.rs",
+      "scope": "regression",
+      "canonical_sha256": "26156e2c67abe474aa3bc2cc4bd0c127ab5f7b0b33e2f11a3fa1932063ac04e0",
+      "fresh_sha256_match": true,
+      "canonical_documented_tests": 30,
+      "canonical_documented_passed": 30,
+      "rerun_status": "rerun_pass",
+      "rerun_executed": 30,
+      "rerun_passed": 30,
+      "rerun_failed": 0,
+      "compile_exit": 0,
+      "test_exit": 0
+    },
+    {
+      "source_basename": "rac_v1_evolution_engine.rs",
+      "scope": "A12-A15",
+      "canonical_sha256": "f7808d6a94cb478506dd559d430755955761c20575201df57e0ac02db2b92b9d",
+      "fresh_sha256_match": true,
+      "canonical_documented_tests": 36,
+      "canonical_documented_passed": 36,
+      "rerun_status": "rerun_pass",
+      "rerun_executed": 36,
+      "rerun_passed": 36,
+      "rerun_failed": 0,
+      "compile_exit": 0,
+      "test_exit": 0
+    }
+  ],
+  "earlier_distinct_precursor": {
+    "documented_passed": 74,
+    "documented_total": 74,
+    "rerun": false
+  },
+  "owner_declared_aggregate": {
+    "total": 589,
+    "independently_reconstructed": false
+  },
+  "canonical_integrated_acceptance": "NO_GO at canonical freeze; not equivalent to unit test failure",
+  "six_competency_evaluation": "UNKNOWN; no integrated separately scored benchmark receipt located in audited materials",
+  "third_party_replication": false
+}

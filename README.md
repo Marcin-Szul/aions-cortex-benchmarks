@@ -50,3 +50,12 @@ We build in the open where it strengthens the Rust AI & systems ecosystem:
 - **Score:** `90/90` unit tests (`100%`, `3/3` locked contracts: `pig_latin` 22/22, `bowling` 31/31, `poker` 37/37)
 - **Hardware:** Single 24 GB NVIDIA Tesla P40 (`Qwen3.6-35B-A3B`, `enable_thinking: false`, MTP-2)
 - **Report:** [benchmarks/2026-12-14-mimi-non-thinking-spitfire-polyglot-rust-90-of-90.md](benchmarks/2026-12-14-mimi-non-thinking-spitfire-polyglot-rust-90-of-90.md)
+
+## 2026-12-21 — RAC v1 Architecture and Evidence Dossier
+
+- **Canonical suite: 212/212 documented PASS** across six component prefabs.
+- **Fresh rerun: 182/182 PASS** across five original matching SHA-256 artifacts. A4's 30 documented passing tests were not executed in the fresh audit due to access limitations; no failed A4 test was observed. Its separate integration acceptance status is documented.
+- Includes architecture, mathematical contracts, named stdout, source fingerprints, literature and a six-competency falsifiable evaluation protocol. Full integrated AGI classification is not established by the component tests alone.
+- **[Read the evidence dossier](benchmarks/rac-v1-2026-12-21/README.md) · [Download the complete ZIP](benchmarks/rac-v1-2026-12-21/RAC-v1-evidence-2026-12-21.zip)** · [Verification](benchmarks/rac-v1-2026-12-21/VERIFICATION.md)
+
+ZIP SHA-256: `876c7968dfbc09a6770a998a2c39ebe104c0b62a32c00340516e4a6b85cb5214`.

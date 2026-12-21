@@ -4,6 +4,12 @@
 
 > **Research status:** implemented and tested cognitive-architecture prototypes; empirical AGI classification remains an open claim. This publication separates proven contracts, observed test outcomes, and the broader hypothesis. It is not a declaration that an integrated RAC v1 has already passed a six-competency blind evaluation.
 
+## Prospective evaluation
+
+[RAC-6/1.0 operational definition and calculator](RAC-6-V1.md) · [Blank score receipt](verification/rac6-blank.json)
+
+The proposed AIONS profile fixes six criteria across five domains. No completed blind run is reported. Current classification under this profile: **UNKNOWN**.
+
 ## Research notes
 
 [Live memory map and CBMS read path](MEMORY-SYSTEMS.md) · [Recall measurements](verification/memory-observations.json)

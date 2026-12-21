@@ -4,6 +4,12 @@
 
 **Status: protocol proposal, not an executed benchmark.** It operationalizes the same six agreed dimensions. It does not impose a seventh condition, ownership restriction, requirement to run on particular hardware, or changing threshold after seeing results.
 
+## Fixed scoring profile
+
+[RAC-6/1.0 operational definition and calculator](RAC-6-V1.md) · [Blank score receipt](verification/rac6-blank.json)
+
+For RAC-6/1.0, adopt the linked thresholds unchanged. The generic template below remains available for separately versioned studies. No reviewer may select different thresholds for a run registered under this profile.
+
 ## Freeze before evaluation
 
 Record system source commit and executable SHA-256, toolchain and dependencies, exact initial memory snapshot hash, task-generator/version and hidden manifest digest, test domains and counts, split rule, scoring and thresholds by criterion, objective oracle/human scoring policy, allowed tools and resources, cold-control baseline, intervention logging and termination policy. A held-out evaluator must reveal tasks only after this freeze. Publish actual raw/appropriately redacted attempt traces, failures, timeouts and abstentions, not just successes. Exclude leaked tasks and document exclusions by a preregistered rule. Preserve a narrow synthetic regression suite separately; do not present it as a broad benchmark.
@@ -47,7 +53,7 @@ Do not treat unit assertions, deterministic duplicate cases or related fixture v
 
 ## Classification and release receipt
 
-Before reveal, the reviewer sets each named aggregate/predicate and threshold $\tau_i$ for the intended operational meaning. If criteria previously included a particular level or human comparator, write it down before scoring; use no retroactive yardstick. For the agreed six-condition definition, $P_i(H)$ denotes the frozen pass rule at version $H$ and the receipt supports classification only if all six are observed and pass:
+For other profiles only, before reveal the reviewer sets each named aggregate/predicate and threshold $\tau_i$ for the intended operational meaning. If criteria previously included a particular level or human comparator, write it down before scoring; use no retroactive yardstick. For the agreed six-condition definition, $P_i(H)$ denotes the frozen pass rule at version $H$ and the receipt supports classification only if all six are observed and pass:
 
 $$P(H)=P_1(H)\wedge P_2(H)\wedge P_3(H)\wedge P_4(H)\wedge P_5(H)\wedge P_6(H).$$
 

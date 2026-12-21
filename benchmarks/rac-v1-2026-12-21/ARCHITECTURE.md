@@ -79,3 +79,7 @@ The archived frozen Domain B fixture adds six scripted network scenarios and det
 ## 6. Acceptance boundary
 
 Integration was NO-GO in the 11:40 UTC canonical freeze. Principal issues: incomplete durable checkpoint semantics, incorrect environment-error classification, incomplete intermodule contract evidence, and missing red-team exam artifact. See [EVIDENCE](EVIDENCE.md) for the named gates and distinctions. A full disk, GPU count, deployment location, owner identity, and model size are not cognitive classification criteria. They matter only insofar as they affect an observed run or the integrity of its evidence.
+
+## 7. Design history
+
+[CPU and memory](CPU-AND-MEMORY.md) · [Rat cortex research](RAT-CORTEX.md)

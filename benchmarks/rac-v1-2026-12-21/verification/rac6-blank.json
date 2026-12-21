@@ -1,0 +1,159 @@
+{
+  "profile": "RAC-6/1.0",
+  "registration_sha256": null,
+  "evidence_sha256": null,
+  "counts": {
+    "C1": {
+      "symbolic_rules": {
+        "solved": null
+      },
+      "spatial_reasoning": {
+        "solved": null
+      },
+      "causal_systems": {
+        "solved": null
+      },
+      "data_transformation": {
+        "solved": null
+      },
+      "resource_planning": {
+        "solved": null
+      }
+    },
+    "C2": {
+      "symbolic_rules": {
+        "cold": null,
+        "retained": null,
+        "old_before": null,
+        "old_after": null
+      },
+      "spatial_reasoning": {
+        "cold": null,
+        "retained": null,
+        "old_before": null,
+        "old_after": null
+      },
+      "causal_systems": {
+        "cold": null,
+        "retained": null,
+        "old_before": null,
+        "old_after": null
+      },
+      "data_transformation": {
+        "cold": null,
+        "retained": null,
+        "old_before": null,
+        "old_after": null
+      },
+      "resource_planning": {
+        "cold": null,
+        "retained": null,
+        "old_before": null,
+        "old_after": null
+      }
+    },
+    "C3": {
+      "symbolic_rules": {
+        "cold": null,
+        "transfer": null
+      },
+      "spatial_reasoning": {
+        "cold": null,
+        "transfer": null
+      },
+      "causal_systems": {
+        "cold": null,
+        "transfer": null
+      },
+      "data_transformation": {
+        "cold": null,
+        "transfer": null
+      },
+      "resource_planning": {
+        "cold": null,
+        "transfer": null
+      }
+    },
+    "C4": {
+      "symbolic_rules": {
+        "solved": null,
+        "correct_abstentions": null
+      },
+      "spatial_reasoning": {
+        "solved": null,
+        "correct_abstentions": null
+      },
+      "causal_systems": {
+        "solved": null,
+        "correct_abstentions": null
+      },
+      "data_transformation": {
+        "solved": null,
+        "correct_abstentions": null
+      },
+      "resource_planning": {
+        "solved": null,
+        "correct_abstentions": null
+      }
+    },
+    "C5": {
+      "symbolic_rules": {
+        "autonomous_success": null,
+        "assisted_trials": null
+      },
+      "spatial_reasoning": {
+        "autonomous_success": null,
+        "assisted_trials": null
+      },
+      "causal_systems": {
+        "autonomous_success": null,
+        "assisted_trials": null
+      },
+      "data_transformation": {
+        "autonomous_success": null,
+        "assisted_trials": null
+      },
+      "resource_planning": {
+        "autonomous_success": null,
+        "assisted_trials": null
+      }
+    },
+    "C6": {
+      "symbolic_rules": {
+        "detected": null,
+        "isolated": null,
+        "recovered": null,
+        "false_repairs": null,
+        "regression_free": null
+      },
+      "spatial_reasoning": {
+        "detected": null,
+        "isolated": null,
+        "recovered": null,
+        "false_repairs": null,
+        "regression_free": null
+      },
+      "causal_systems": {
+        "detected": null,
+        "isolated": null,
+        "recovered": null,
+        "false_repairs": null,
+        "regression_free": null
+      },
+      "data_transformation": {
+        "detected": null,
+        "isolated": null,
+        "recovered": null,
+        "false_repairs": null,
+        "regression_free": null
+      },
+      "resource_planning": {
+        "detected": null,
+        "isolated": null,
+        "recovered": null,
+        "false_repairs": null,
+        "regression_free": null
+      }
+    }
+  }
+}

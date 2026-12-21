@@ -58,7 +58,13 @@ We build in the open where it strengthens the Rust AI & systems ecosystem:
 - Includes architecture, mathematical contracts, named stdout, source fingerprints, literature and a six-competency falsifiable evaluation protocol. Full integrated AGI classification is not established by the component tests alone.
 - **[Read the evidence dossier](benchmarks/rac-v1-2026-12-21/README.md) · [Download the complete ZIP](benchmarks/rac-v1-2026-12-21/RAC-v1-evidence-2026-12-21.zip)** · [Verification](benchmarks/rac-v1-2026-12-21/VERIFICATION.md)
 
-ZIP SHA-256: `90394599064fad8ef8510bc6ca16caedacf2bd55796f7ec3ee5cfa0f0d3e637e`.
+ZIP SHA-256: `60fa2a1a7906f006b59d04485afac4e955d3bffd83e5dbb2f07771b43b4801b5`.
+
+### Prospective AGI assessment
+
+[RAC-6/1.0 rules and calculator](benchmarks/rac-v1-2026-12-21/RAC-6-V1.md) · [Blank receipt](benchmarks/rac-v1-2026-12-21/verification/rac6-blank.json) · [Pre-profile archive](https://github.com/Marcin-Szul/aions-cortex-benchmarks/blob/3dbd9c54fe3df27030614607df80745a5718f708/benchmarks/rac-v1-2026-12-21/RAC-v1-evidence-2026-12-21.zip)
+
+Project-defined thresholds fixed before evaluation. Integrated result: **UNKNOWN**.
 
 ### RAC v1 research notes
 

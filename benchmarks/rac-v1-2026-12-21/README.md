@@ -6,9 +6,11 @@
 
 ## Research notes
 
+[Live memory map and CBMS read path](MEMORY-SYSTEMS.md) · [Recall measurements](verification/memory-observations.json)
+
 [CPU and memory](CPU-AND-MEMORY.md) · [Rat cortex research](RAT-CORTEX.md)
 
-The expanded edition adds design provenance and proposed measurements. It preserves the original test results.
+This edition includes measured archive retrieval, hardware placement and research provenance. It preserves the original test results.
 
 ## Evidence at a glance
 

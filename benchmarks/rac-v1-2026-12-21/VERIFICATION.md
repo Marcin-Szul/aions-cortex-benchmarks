@@ -34,3 +34,9 @@ Only execute authorized, reviewed source. Preserve the input SHA-256, compiler v
 Record an issue with: snapshot/commit, original hash, test name or formal property, environment/compiler, exact invocation, expected predicate, actual result, and minimal trace or counterexample. Specify whether it is ACCESS_BLOCKED, SETUP_FAILURE, COMPILE_FAILURE, TEST_FAILURE, ACCEPTANCE_FAILURE, or independent PASS. The six-competency benchmark separately requires the frozen task and scoring protocols; an engineering result must not be mislabelled a cognitive score.
 
 We welcome independent reviewers. Challenge the actual mathematics or the same six criteria under a preregistered evaluation; do not treat project identity, machine access problems or lack of a particular vendor's endorsement as invalidating recorded results.
+
+## Memory observations
+
+[Live memory map and CBMS read path](MEMORY-SYSTEMS.md) · [Recall measurements](verification/memory-observations.json)
+
+Check that current plus superseded rows equals the archive total and that the segment lengths sum to the stated payload bytes. Count L2 and L3 labels in each call. The aggregate record cannot independently authenticate private content or reproduce a historical cache state. The engine receipt script covers the original component tests only.
